@@ -1,0 +1,21 @@
+{
+  "input_panel": "data/processed/erco_hourly_feasible.csv",
+  "input_event_window": "data/processed/erco_event_hourly_feasible.csv",
+  "input_events": "data/processed/erco_events_feasible.csv",
+  "n_complete_events": 19,
+  "persistence_windows": [
+    "1_6",
+    "1_12",
+    "1_24",
+    "25_48"
+  ],
+  "bootstrap_draws": 2000,
+  "thermal_rank_permutation_draws": 20000,
+  "files": {
+    "episode_table": "results/deepening/formation_mechanism_event.csv",
+    "persistence_main": "results/deepening/formation_persistence_main.csv",
+    "persistence_robustness": "results/deepening/formation_persistence_robustness.csv",
+    "thermal_main": "results/deepening/thermal_memory_refutation_main.csv",
+    "thermal_robustness": "results/deepening/thermal_memory_refutation_robustness.csv"
+  }
+}

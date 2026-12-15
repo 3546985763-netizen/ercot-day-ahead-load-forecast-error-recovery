@@ -1,0 +1,13 @@
+path,exposure,exposure_label,window,n_events,spearman_rho,permutation_p_two_sided,directional_result,holm_p_family
+thermal_memory_accumulation,duration_h,event duration,1_6,19,-0.7108437523965038,0.0009499525023748813,opposite_to_theory,0.010449477526123694
+thermal_memory_accumulation,duration_h,event duration,1_12,19,-0.7138304908519512,0.0007999600019999,opposite_to_theory,0.0095995200239988
+thermal_memory_accumulation,duration_h,event duration,1_24,19,-0.5445819783765932,0.017049147542622867,opposite_to_theory,0.11934403279836008
+thermal_memory_accumulation,duration_h,event duration,25_48,19,-0.0029867384554474945,0.991950402479876,not_conclusive,1.0
+thermal_memory_accumulation,moisture_load_degree_h,cumulative dew-point excess,1_6,19,-0.7117157332806074,0.0012499375031248437,opposite_to_theory,0.012499375031248436
+thermal_memory_accumulation,moisture_load_degree_h,cumulative dew-point excess,1_12,19,-0.6379991838409391,0.004149792510374482,opposite_to_theory,0.03734813259337033
+thermal_memory_accumulation,moisture_load_degree_h,cumulative dew-point excess,1_24,19,-0.5607723225231913,0.01294935253237338,opposite_to_theory,0.10359482025898704
+thermal_memory_accumulation,moisture_load_degree_h,cumulative dew-point excess,25_48,19,-0.02896007299415542,0.9087545622718864,not_conclusive,1.0
+thermal_memory_accumulation,joint_heat_moisture_load,joint heat-moisture load,1_6,19,-0.4859649122807017,0.036098195090245484,opposite_to_theory,0.20518974051297437
+thermal_memory_accumulation,joint_heat_moisture_load,joint heat-moisture load,1_12,19,-0.4929824561403509,0.03419829008549573,opposite_to_theory,0.20518974051297437
+thermal_memory_accumulation,joint_heat_moisture_load,joint heat-moisture load,1_24,19,-0.45789473684210524,0.048597570121493926,opposite_to_theory,0.20518974051297437
+thermal_memory_accumulation,joint_heat_moisture_load,joint heat-moisture load,25_48,19,0.0543859649122807,0.8247587620618969,not_conclusive,1.0

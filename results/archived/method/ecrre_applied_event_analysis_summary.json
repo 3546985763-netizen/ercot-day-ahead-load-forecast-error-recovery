@@ -1,0 +1,9 @@
+{
+  "events_total": 35,
+  "events_with_oof_ecrre": 19,
+  "observed_mean_1_24": 96.0701754385965,
+  "ecrre_pred_mean_1_24": 18.53636549345156,
+  "calibrated_mean_1_24": 77.53380994514495,
+  "calibrated_cum_1_24": 1860.8114386834782,
+  "mean_abs_prediction_error_1_24": 571.4791451337063
+}

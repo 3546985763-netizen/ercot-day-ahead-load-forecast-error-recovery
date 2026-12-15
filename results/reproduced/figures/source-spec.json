@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "revision": 9,
+  "project": {
+    "title": "Event-end forecast-error recovery in ERCOT",
+    "question": "How do compound hot–humid event endings shape forecast-error recovery, mechanisms and contextual mitigation in ERCOT?",
+    "synthetic": false
+  },
+  "sources": [
+    {
+      "id": "src_rq_md",
+      "kind": "file",
+      "path": "results/manuscript/RQ.md",
+      "verified": true
+    },
+    {
+      "id": "src_rq_result",
+      "kind": "file",
+      "path": "results/manuscript/RQ_result.md",
+      "verified": true
+    },
+    {
+      "id": "src_story",
+      "kind": "file",
+      "path": "results/manuscript/story.md",
+      "verified": true
+    },
+    {
+      "id": "src_rq2_profile",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq2_event_profiles.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq2_robust",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq2_robustness.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq2_validation",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq2_independent_validation.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq3_persist_main",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq3_formation_persistence_main.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq3_persist_robust",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq3_formation_persistence_robustness.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq3_persist_validation",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq3_formation_persistence_time_validation.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq3_thermal",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq3_thermal_memory_refutation_main.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq3_thermal_robust",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq3_thermal_memory_refutation_robustness.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq4_calibration",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq4_mitigation_ecrre.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq4_calibration_validation",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq4_mitigation_ecrre_chronological.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq4_cooling",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq4_cooling_refutation.csv",
+      "verified": true
+    },
+    {
+      "id": "src_rq4_cooling_phase",
+      "kind": "file",
+      "path": "results/archived/figure_sources/rq4_cooling_event_phase_contrast.csv",
+      "verified": true
+    },
+    {
+      "id": "src_recipe",
+      "kind": "file",
+      "path": "code/figures/figure_recipes.py",
+      "verified": true
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ds_rq2_recovery",
+      "source_id": "src_rq2_profile",
+      "path": "results/reproduced/figure_inputs/rq2_recovery_profile.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "kind": "string",
+        "h": "number",
+        "mean_delta": "number",
+        "sd": "number",
+        "n": "number"
+      },
+      "units": {
+        "h": "hours after event end",
+        "mean_delta": "MW",
+        "sd": "MW",
+        "n": "events"
+      },
+      "conditions": "19 complete compound events, 73 matched non-event windows and 35 hot-only events; h=1–48 after event end; values are changes relative to the event-before baseline.",
+      "uncertainty": "Between-event standard deviation (sd) for each profile; no confidence interval was reported in the source.",
+      "transforms": [
+        "Profile means are copied from main_fixed/event_profiles.csv."
+      ]
+    },
+    {
+      "id": "ds_rq2_robust",
+      "source_id": "src_rq2_robust",
+      "path": "results/reproduced/figure_inputs/rq2_robustness_abs.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "variant": "string",
+        "metric": "string",
+        "n": "number",
+        "estimate": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_boot": "number"
+      },
+      "units": {
+        "n": "events",
+        "estimate": "MW",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "p_boot": "dimensionless"
+      },
+      "conditions": "P80 temperature and P70 dew-point feasibility sensitivity; early post-event absolute-error change relative to matched non-events.",
+      "uncertainty": "Reported 95% bootstrap confidence interval and bootstrap p value.",
+      "transforms": [
+        "Rows are filtered from robustness.csv to the reported abs_delta_1_6 measurement-sensitivity entries."
+      ]
+    },
+    {
+      "id": "ds_rq2_validation",
+      "source_id": "src_rq2_validation",
+      "path": "results/reproduced/figure_inputs/rq2_validation_abs.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "validation": "string",
+        "metric": "string",
+        "source": "string",
+        "n": "number",
+        "mean": "number",
+        "p_t": "number",
+        "p_sign": "number"
+      },
+      "units": {
+        "n": "events",
+        "mean": "MW",
+        "p_t": "dimensionless",
+        "p_sign": "dimensionless"
+      },
+      "conditions": "Independent warm-season and event-index slices under P80 temperature and P70 dew-point measurement sensitivity; early post-event absolute-error change relative to matched non-events.",
+      "uncertainty": "The source reports point estimates and t/sign-test p values but no confidence intervals.",
+      "transforms": [
+        "Rows are filtered from independent_validation.csv to abs_delta_1_6 and P80xP70_measurement_sensitivity."
+      ]
+    },
+    {
+      "id": "ds_rq3_persist_main",
+      "source_id": "src_rq3_persist_main",
+      "path": "results/reproduced/figure_inputs/rq3_persistence_main.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "path": "string",
+        "window": "string",
+        "interpretation": "string",
+        "n_rows": "number",
+        "n_events": "number",
+        "beta_baseline_residual": "number",
+        "cluster_se": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_cluster": "number",
+        "r2": "number",
+        "event_spearman_rho": "number",
+        "event_spearman_p": "number"
+      },
+      "units": {
+        "n_rows": "rows",
+        "n_events": "events",
+        "beta_baseline_residual": "dimensionless coefficient",
+        "cluster_se": "dimensionless coefficient",
+        "ci_low": "dimensionless coefficient",
+        "ci_high": "dimensionless coefficient",
+        "p_cluster": "dimensionless",
+        "r2": "dimensionless",
+        "event_spearman_rho": "dimensionless",
+        "event_spearman_p": "dimensionless"
+      },
+      "conditions": "19 complete events; post-event residual regressed on event-before residual baseline with event-clustered standard errors.",
+      "uncertainty": "Reported 95% cluster-robust confidence intervals.",
+      "transforms": [
+        "Windows and coefficients are copied from formation_persistence_main.csv."
+      ]
+    },
+    {
+      "id": "ds_rq3_persist_validation",
+      "source_id": "src_rq3_persist_validation",
+      "path": "results/reproduced/figure_inputs/rq3_persistence_validation.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "slice": "string",
+        "n_rows": "number",
+        "n_events": "number",
+        "beta": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_cluster": "number"
+      },
+      "units": {
+        "n_rows": "rows",
+        "n_events": "events",
+        "beta": "dimensionless coefficient",
+        "ci_low": "dimensionless coefficient",
+        "ci_high": "dimensionless coefficient",
+        "p_cluster": "dimensionless"
+      },
+      "conditions": "Independent chronological slices with the same persistence specification.",
+      "uncertainty": "Reported 95% cluster-robust confidence intervals.",
+      "transforms": [
+        "Rows are copied from formation_persistence_time_validation.csv."
+      ]
+    },
+    {
+      "id": "ds_rq3_thermal",
+      "source_id": "src_rq3_thermal",
+      "path": "results/reproduced/figure_inputs/rq3_thermal_refutation.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "path": "string",
+        "exposure": "string",
+        "exposure_label": "string",
+        "window": "string",
+        "directional_result": "string",
+        "n_events": "number",
+        "spearman_rho": "number",
+        "permutation_p_two_sided": "number",
+        "holm_p_family": "number"
+      },
+      "units": {
+        "n_events": "events",
+        "spearman_rho": "dimensionless",
+        "permutation_p_two_sided": "dimensionless",
+        "holm_p_family": "dimensionless"
+      },
+      "conditions": "19 complete events; event-level Spearman associations between exposure and post-event overprediction across recovery windows.",
+      "uncertainty": "Point correlations with two-sided permutation p values and Holm-adjusted family p values; no interval was reported.",
+      "transforms": [
+        "Rows are copied from thermal_memory_refutation_main.csv."
+      ]
+    },
+    {
+      "id": "ds_rq4_calibration",
+      "source_id": "src_rq4_calibration",
+      "path": "results/reproduced/figure_inputs/rq4_calibration_abs.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "analysis": "string",
+        "window": "string",
+        "metric": "string",
+        "units": "string",
+        "n_events": "number",
+        "mean": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_boot": "number",
+        "p_t": "number",
+        "p_sign": "number"
+      },
+      "units": {
+        "n_events": "events",
+        "mean": "MW absolute-error gain",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "p_boot": "dimensionless",
+        "p_t": "dimensionless",
+        "p_sign": "dimensionless"
+      },
+      "conditions": "19-event event-group out-of-fold ECRRE calibration versus the unchanged report forecast.",
+      "uncertainty": "Reported 95% bootstrap confidence intervals and bootstrap, t-test and sign-test p values.",
+      "transforms": [
+        "Only gain_abs rows are used so each figure has one y-unit. gain_sq is retained in the copied source and described in the caption."
+      ]
+    },
+    {
+      "id": "ds_rq4_calibration_validation",
+      "source_id": "src_rq4_calibration_validation",
+      "path": "results/reproduced/figure_inputs/rq4_calibration_validation.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "analysis": "string",
+        "window": "string",
+        "metric": "string",
+        "units": "string",
+        "n_events": "number",
+        "mean": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_boot": "number",
+        "p_t": "number",
+        "p_sign": "number"
+      },
+      "units": {
+        "n_events": "events",
+        "mean": "MW absolute-error gain",
+        "ci_low": "MW",
+        "ci_high": "MW",
+        "p_boot": "dimensionless",
+        "p_t": "dimensionless",
+        "p_sign": "dimensionless"
+      },
+      "conditions": "Historical event-group OOF reference and four-event chronological holdout, both at the 1–6 hour window.",
+      "uncertainty": "Reported 95% bootstrap confidence intervals.",
+      "transforms": [
+        "Historical row is copied from mitigation_ecrre.csv and holdout row from mitigation_ecrre_chronological.csv."
+      ]
+    },
+    {
+      "id": "ds_rq4_cooling",
+      "source_id": "src_rq4_cooling",
+      "path": "results/reproduced/figure_inputs/rq4_cooling_abs.csv",
+      "row_key": "row_id",
+      "columns": {
+        "row_id": "string",
+        "analysis": "string",
+        "measure": "string",
+        "outcome": "string",
+        "interpretation": "string",
+        "coefficient": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_cluster": "number",
+        "n_rows": "number",
+        "n_events": "number"
+      },
+      "units": {
+        "coefficient": "MW per source cooling unit",
+        "ci_low": "MW per source cooling unit",
+        "ci_high": "MW per source cooling unit",
+        "p_cluster": "dimensionless",
+        "n_rows": "hours",
+        "n_events": "events"
+      },
+      "conditions": "912 post-event hours from 19 events; event and relative-hour fixed effects with event-clustered inference; outcome is absolute residual.",
+      "uncertainty": "Reported 95% cluster-robust confidence intervals.",
+      "transforms": [
+        "Rows are filtered from cooling_refutation.csv to the abs_residual outcome."
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c_rq2_recovery",
+      "text": "Early absolute forecast error increases under the P80/P70 sensitivity specification. The P90/P75 signed-residual profile remains displaced relative to the pre-event baseline in the later window.",
+      "status": "supported",
+      "evidence_ids": [
+        "ds_rq2_recovery",
+        "ds_rq2_robust",
+        "ds_rq2_validation"
+      ],
+      "scope": "ERCOT 2019–2024. The P90/P75 signed-residual profile and P80/P70 early absolute-error contrasts use distinct event samples.",
+      "limitations": "The signed profile describes displacement from the pre-event baseline. The supplied absolute-error evidence concerns hours 1–6 and does not establish a return trajectory or a causal weather effect."
+    },
+    {
+      "id": "c_rq3_persistence",
+      "text": "The event-before residual state carries into post-event residuals and attenuates across recovery windows.",
+      "status": "supported",
+      "evidence_ids": [
+        "ds_rq3_persist_main",
+        "ds_rq3_persist_validation"
+      ],
+      "scope": "19 complete events and chronological validation slices.",
+      "limitations": "Early and late time slices differ in precision, and the estimate is not a causal mediation coefficient."
+    },
+    {
+      "id": "c_rq3_thermal",
+      "text": "Accumulated duration and dew-point excess do not show the predicted positive gradient in early post-event overprediction.",
+      "status": "contested",
+      "evidence_ids": [
+        "ds_rq3_thermal"
+      ],
+      "scope": "19 complete events and multiple recovery windows.",
+      "limitations": "The direction is a refutation of the stated candidate mechanism in this sample, not proof that thermal or humidity processes never affect load."
+    },
+    {
+      "id": "c_rq4_calibration",
+      "text": "Event-conditioned ECRRE calibration lowers absolute error in selected early windows in the historical event-group out-of-sample test, with no replicated gain in the chronological holdout.",
+      "status": "supported",
+      "evidence_ids": [
+        "ds_rq4_calibration",
+        "ds_rq4_calibration_validation"
+      ],
+      "scope": "19 historical events and four-event chronological holdout.",
+      "limitations": "The result is contextual and does not establish real-time operational benefit."
+    },
+    {
+      "id": "c_rq4_cooling",
+      "text": "Faster post-event cooling is associated with larger absolute residuals in the reported fixed-effects specification.",
+      "status": "contested",
+      "evidence_ids": [
+        "ds_rq4_cooling"
+      ],
+      "scope": "912 post-event hours and 19 events.",
+      "limitations": "This is a robustly signed association in the available sample, not a causal effect of cooling."
+    }
+  ],
+  "entities": [],
+  "relations": [],
+  "figures": [
+    {
+      "id": "rq2_recovery_main",
+      "kind": "recipe",
+      "dataset_id": "ds_rq2_recovery",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the signed residual trajectory remain displaced after event end?",
+      "reader_task": "Compare the event profile with matched non-event and hot-only reference profiles over 48 hours.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "The plotted outcome is signed residual change. Early absolute-error contrasts use separate figures and a different event definition.",
+      "invariants": [
+        "Every line uses source-reported event means and between-event SD.",
+        "The zero line is the event-before baseline."
+      ],
+      "caption": "Event-end recovery profile. Curves show mean signed residual change relative to each event-before baseline across 48 post-event hours. Shading is the source-reported between-event SD, not a confidence interval. The compound hot–humid profile fluctuates and remains below baseline in the later window. The matched non-event and hot-only profiles are shown as reference trajectories.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ2"
+      ],
+      "analysis_type": "main"
+    },
+    {
+      "id": "rq2_robustness_abs",
+      "kind": "recipe",
+      "dataset_id": "ds_rq2_robust",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the early absolute-error increase persist under measurement-sensitive specifications?",
+      "reader_task": "Compare reported point estimates and 95% bootstrap intervals across alternative threshold, winsorization and station-quality specifications.",
+      "evidence_role": "robustness",
+      "cannot_infer": "The sensitivity estimates do not establish uniform significance across specifications and are not causal effects.",
+      "invariants": [
+        "Zero means no change relative to the matched non-event window.",
+        "Interval definitions are copied from the source."
+      ],
+      "caption": "Absolute-error robustness. Points show early post-event absolute-error change relative to matched non-event windows under alternative measurement specifications. Error bars are 95% bootstrap confidence intervals. The source reports five specifications with differing event counts.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ2"
+      ],
+      "analysis_type": "robustness"
+    },
+    {
+      "id": "rq2_validation_abs",
+      "kind": "recipe",
+      "dataset_id": "ds_rq2_validation",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the early absolute-error increase also appear in the warm-season-threshold slices?",
+      "reader_task": "Show point estimates for warm-season and event-index slices under the feasible P80/P70 measurement sensitivity.",
+      "evidence_role": "validation",
+      "cannot_infer": "The four plotted slices use full warm-season thresholds. The manuscript separately reports a check with thresholds fitted on the training years.",
+      "invariants": [
+        "All four values use the same early absolute-error contrast.",
+        "Point estimates and reported t-test p values are shown without invented intervals."
+      ],
+      "caption": "Warm-season-threshold slice comparison. Points show early absolute-error change relative to matched non-event windows. The source reports point estimates, event counts and t-test p values but no confidence intervals. All four slices are positive, with precision varying by slice.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ2"
+      ],
+      "analysis_type": "validation"
+    },
+    {
+      "id": "rq3_persistence_main",
+      "kind": "recipe",
+      "dataset_id": "ds_rq3_persist_main",
+      "claim_ids": [
+        "c_rq3_persistence"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the event-before residual state carry into later residuals and decay?",
+      "reader_task": "Plot the baseline carry-over coefficient by post-event window with cluster-robust uncertainty.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "The coefficient is a statistical persistence association, not a causal mechanism estimate.",
+      "invariants": [
+        "Window order is fixed by the reported source.",
+        "Error bars are source-reported 95% cluster-robust intervals."
+      ],
+      "caption": "Forecast-error persistence. Points show the coefficient linking the event-before residual baseline to post-event residuals across reported windows. Error bars are 95% cluster-robust confidence intervals. The coefficient declines from early to late windows, consistent with attenuating state carry-over.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ3"
+      ],
+      "analysis_type": "main"
+    },
+    {
+      "id": "rq3_persistence_validation",
+      "kind": "recipe",
+      "dataset_id": "ds_rq3_persist_validation",
+      "claim_ids": [
+        "c_rq3_persistence"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does persistence replicate in chronological time slices?",
+      "reader_task": "Compare the reported carry-over coefficients for the early and late time slices with their cluster-robust intervals.",
+      "evidence_role": "validation",
+      "cannot_infer": "The early slice is imprecise and the two slices do not establish all-period stability.",
+      "invariants": [
+        "Both slices use the same persistence specification.",
+        "Intervals are source-reported 95% cluster-robust intervals."
+      ],
+      "caption": "Chronological validation of persistence. The later 2023–2024 slice supports positive carry-over, while the 2019–2021 slice is less precise and includes zero.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ3"
+      ],
+      "analysis_type": "validation"
+    },
+    {
+      "id": "rq3_thermal_refutation",
+      "kind": "recipe",
+      "dataset_id": "ds_rq3_thermal",
+      "claim_ids": [
+        "c_rq3_thermal"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does stronger cumulative exposure produce stronger early overprediction?",
+      "reader_task": "Compare event-level Spearman correlations across exposure families and recovery windows.",
+      "evidence_role": "robustness",
+      "cannot_infer": "The correlations do not rule out effects on other outcomes or time windows, and joint heat–moisture results are exploratory.",
+      "invariants": [
+        "Zero denotes no rank association.",
+        "The exploratory joint exposure series is visually distinguished but retained."
+      ],
+      "caption": "Thermal-memory candidate check. Lines show event-level Spearman correlations between exposure and post-event overprediction. Negative early correlations for duration and cumulative dew-point excess run opposite to the predicted positive gradient. No interval was reported; the source reports two-sided permutation and Holm-adjusted p values.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ3"
+      ],
+      "analysis_type": "robustness"
+    },
+    {
+      "id": "rq4_calibration_main",
+      "kind": "recipe",
+      "dataset_id": "ds_rq4_calibration",
+      "claim_ids": [
+        "c_rq4_calibration"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Where in the recovery window does ECRRE calibration reduce absolute error?",
+      "reader_task": "Compare absolute-error gains by recovery window with bootstrap intervals.",
+      "evidence_role": "main_analysis",
+      "cannot_infer": "The historical event-group result does not imply real-time or cross-period operational improvement.",
+      "invariants": [
+        "Positive gain means lower absolute error after calibration.",
+        "Each interval is a 95% bootstrap confidence interval."
+      ],
+      "caption": "ECRRE calibration gains. Positive values indicate lower absolute error after adding the event-conditioned prediction correction to the report forecast. Points and 95% bootstrap intervals are shown by recovery window for 19 events in the grouped out-of-sample test. Gains are concentrated in early windows. The late-window interval includes zero.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ4"
+      ],
+      "analysis_type": "main"
+    },
+    {
+      "id": "rq4_calibration_validation",
+      "kind": "recipe",
+      "dataset_id": "ds_rq4_calibration_validation",
+      "claim_ids": [
+        "c_rq4_calibration"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "Does the historical calibration gain survive chronological holdout?",
+      "reader_task": "Place the historical 1–6 hour event-group estimate beside the four-event chronological holdout.",
+      "evidence_role": "validation",
+      "cannot_infer": "The holdout is small and its interval is wide, so it cannot establish a precise null.",
+      "invariants": [
+        "Both points use gain_abs at the 1–6 hour window.",
+        "Positive gain means lower absolute error."
+      ],
+      "caption": "Chronological validation of calibration. The historical event-group out-of-fold estimate is positive, whereas the four-event chronological holdout is slightly negative with a wide 95% bootstrap interval. This preserves the reported boundary on time-out generalization.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ4"
+      ],
+      "analysis_type": "validation"
+    },
+    {
+      "id": "rq4_cooling_refutation",
+      "kind": "recipe",
+      "dataset_id": "ds_rq4_cooling",
+      "claim_ids": [
+        "c_rq4_cooling"
+      ],
+      "entity_ids": [],
+      "relation_ids": [],
+      "reader_question": "How is post-event cooling magnitude associated with absolute forecast error?",
+      "reader_task": "Compare fixed-effects coefficients for temperature and combined temperature/dew-point drops on absolute residual.",
+      "evidence_role": "robustness",
+      "cannot_infer": "The positive association does not identify a causal effect of cooling or prove the same direction outside this sample.",
+      "invariants": [
+        "Positive coefficients are opposite to the protective-cooling prediction.",
+        "Error bars are 95% cluster-robust intervals."
+      ],
+      "caption": "Cooling candidate check. Coefficients relate post-event cooling measures to absolute residual in the event and relative-hour fixed-effects specification. Positive coefficients indicate that larger post-event drops in temperature or combined temperature and dew point are associated with larger absolute residuals. Error bars are 95% cluster-robust confidence intervals. The source also reports 19 positive leave-one-event-out temperature-drop coefficients, with range +67.06 to +108.05 MW per °C.",
+      "representation": "quantitative",
+      "mapping": {
+        "recipe_source_id": "src_recipe"
+      },
+      "visual": {
+        "width_mm": 170,
+        "height_mm": 105,
+        "font_size": 8,
+        "export_dpi": 300,
+        "text_export": "outline"
+      },
+      "rq_ids": [
+        "RQ4"
+      ],
+      "analysis_type": "robustness"
+    }
+  ],
+  "protected": [],
+  "history": [
+    {
+      "revision": 3,
+      "note": "Aligned the recovery claim, statistical interpretation, and captions with the current manuscript. Re-exported all nine source-linked figures from their unchanged datasets to restore SVG bindings and archive integrity."
+    },
+    {
+      "revision": 4,
+      "note": "Aligned RQ1–RQ4 wording in the manuscript and its research notes. Figure data, recipes, and exported artwork are unchanged."
+    },
+    {
+      "revision": 5,
+      "note": "Aligned the manuscript, supplement, and current research notes with the tested RQ3 and RQ4 scope. The source datasets, figure recipes, and artwork are unchanged."
+    },
+    {
+      "revision": 6,
+      "note": "Audited cross-section scientific consistency, clarified test and comparison scopes, and aligned manuscript, supplement, and current research notes. Source data and figure artwork are unchanged."
+    },
+    {
+      "revision": 7,
+      "note": "Aligned RQ1 and RQ4 wording in the manuscript and current research notes. Figure artwork and result data are unchanged."
+    },
+    {
+      "revision": 8,
+      "note": "Aligned reporting notes and caption text with the final PDF, including the five displayed baselines in Table 1 and six comparisons in the supplement. Figure exports and source data are unchanged."
+    },
+    {
+      "revision": 9,
+      "note": "Aligned the five displayed baselines across Table 1, Tables S1 and S8, Figure S7, and current reporting notes. The six evaluated baselines and source estimates are preserved in the research records."
+    }
+  ],
+  "style_profile": "code/figures/style-profile.json"
+}

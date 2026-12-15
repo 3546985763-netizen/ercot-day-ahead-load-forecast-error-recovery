@@ -1,0 +1,5 @@
+row_id,analysis,measure,outcome,coefficient,ci_low,ci_high,p_cluster,n_rows,n_events,interpretation
+cooling_1,cooling_protection_refutation,temp_drop,abs_residual,88.32128023195011,14.04345005905671,162.59911040484351,0.0197782865519562,912,19,positive coefficient contradicts protective cooling prediction
+cooling_2,cooling_protection_refutation,temp_plus_dew_drop,abs_residual,93.93733688867523,13.942372539161738,173.93230123818876,0.0213595838839973,912,19,positive coefficient contradicts protective cooling prediction
+cooling_3,cooling_protection_refutation_robustness_controls,cool_temp,abs_residual,92.90858412265872,10.50554135019432,175.31162689512314,0.0271163202078544,912,19,positive coefficient contradicts protective cooling prediction
+cooling_4,cooling_protection_refutation_robustness_controls,ddew,abs_residual,-19.42021013033079,-190.6726758623176,151.83225560165604,0.8241099460048305,912,19,positive coefficient contradicts protective cooling prediction

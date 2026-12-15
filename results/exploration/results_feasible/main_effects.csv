@@ -1,0 +1,5 @@
+n_event,n_control,estimate,ci_low,ci_high,p_value,metric,specification
+1,5,,,,,mean_MW_1_24,primary_compound_vs_matched_control
+1,5,,,,,cum_MWh_1_24,primary_compound_vs_matched_control
+1,5,,,,,mean_MW_25_48,primary_compound_vs_matched_control
+1,35,,,,,mean_MW_1_24,compound_vs_hot_only

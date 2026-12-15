@@ -1,0 +1,10 @@
+{
+  "n_events": 19,
+  "phases": [
+    "1_6",
+    "7_12",
+    "13_24",
+    "25_48"
+  ],
+  "file": "results/deepening/formation_phase_profile.csv"
+}

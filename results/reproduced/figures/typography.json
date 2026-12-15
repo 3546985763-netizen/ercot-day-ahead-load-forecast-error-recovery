@@ -1,0 +1,2830 @@
+{
+  "passed": true,
+  "figures": {
+    "rq2_recovery_main": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:0",
+          "text": "Hours after event end",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:2",
+          "text": "1",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:4",
+          "text": "6",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:6",
+          "text": "12",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:8",
+          "text": "24",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:10",
+          "text": "36",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:12",
+          "text": "48",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:14",
+          "text": "Signed residual change (MW)",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:16",
+          "text": "-6000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:18",
+          "text": "-5000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:20",
+          "text": "-4000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:22",
+          "text": "-3000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:24",
+          "text": "-2000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:26",
+          "text": "-1000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:28",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:30",
+          "text": "1000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:32",
+          "text": "2000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:38",
+          "text": "Compound hot–humid",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:39",
+          "text": "Matched non-event",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_recovery_main:text:40",
+          "text": "High-temperature only",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq2_robustness_abs": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:p:robust_1",
+          "text": "p=0.238",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:p:robust_2",
+          "text": "p=0.957",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:p:robust_3",
+          "text": "p=0.068",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:p:robust_4",
+          "text": "p=0.002",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:p:robust_5",
+          "text": "p=0.049",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:5",
+          "text": "事件后早期绝对误差相对匹配非事件的变化（MW）",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:7",
+          "text": "-1000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:9",
+          "text": "-500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:11",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:13",
+          "text": "500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:15",
+          "text": "1000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:17",
+          "text": "1500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:19",
+          "text": "2000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:21",
+          "text": "2500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:23",
+          "text": "3000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:25",
+          "text": "测量设定",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:27",
+          "text": "P80 / P65",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:29",
+          "text": "P85 / P70",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:31",
+          "text": "P90 / P70",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:33",
+          "text": "1%/99%缩尾",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_robustness_abs:text:35",
+          "text": "站点数不少于中位数",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq2_validation_abs": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:note:validation_1",
+          "text": "n=7; p=0.043",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:note:validation_2",
+          "text": "n=5; p=0.016",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:note:validation_3",
+          "text": "n=7; p=0.014",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:note:validation_4",
+          "text": "n=7; p=0.049",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:4",
+          "text": "事件后早期绝对误差相对匹配非事件的变化（MW）",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:6",
+          "text": "-500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:8",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:10",
+          "text": "500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:12",
+          "text": "1000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:14",
+          "text": "1500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:16",
+          "text": "2000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:18",
+          "text": "2500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:20",
+          "text": "3000",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:22",
+          "text": "独立切片",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:24",
+          "text": "2019–2021",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:26",
+          "text": "2023–2024",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:28",
+          "text": "偶数事件",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq2_validation_abs:text:30",
+          "text": "奇数事件",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq3_persistence_main": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:p:1_6",
+          "text": "p=0.005",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:p:1_12",
+          "text": "p=0.005",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:p:1_24",
+          "text": "p=0.024",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:p:25_48",
+          "text": "p=0.002",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:4",
+          "text": "Post-event window (hours)",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:6",
+          "text": "1–6",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:8",
+          "text": "1–12",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:10",
+          "text": "1–24",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:12",
+          "text": "25–48",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:14",
+          "text": "Pre-event residual carryover coefficient",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:16",
+          "text": "-0.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:18",
+          "text": "0.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:20",
+          "text": "0.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:22",
+          "text": "1.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:24",
+          "text": "1.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:26",
+          "text": "2.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:28",
+          "text": "2.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:30",
+          "text": "3.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_main:text:32",
+          "text": "3.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq3_persistence_validation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:p:2019_2021",
+          "text": "p=0.171",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:p:2023_2024",
+          "text": "p=0.033",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:2",
+          "text": "事件前残差传导系数",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:4",
+          "text": "-0.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:6",
+          "text": "0.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:8",
+          "text": "0.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:10",
+          "text": "1.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:12",
+          "text": "1.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:14",
+          "text": "2.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:16",
+          "text": "2.5",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:18",
+          "text": "时间切片",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:20",
+          "text": "2019–2021",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_persistence_validation:text:22",
+          "text": "2023–2024",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq3_thermal_refutation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:0",
+          "text": "事件后窗口（小时）",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:2",
+          "text": "1–6",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:4",
+          "text": "1–12",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:6",
+          "text": "1–24",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:8",
+          "text": "25–48",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:10",
+          "text": "事件级过预测斯皮尔曼 ρ",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:12",
+          "text": "-1.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:14",
+          "text": "-0.8",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:16",
+          "text": "-0.6",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:18",
+          "text": "-0.4",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:20",
+          "text": "-0.2",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:22",
+          "text": "0.0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:24",
+          "text": "0.2",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:26",
+          "text": "0.4",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:32",
+          "text": "事件持续时间",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:33",
+          "text": "累计露点超额",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq3_thermal_refutation:text:34",
+          "text": "联合热湿负荷（探索性）",
+          "role": "legend",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq4_calibration_main": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_1_3",
+          "text": "p=0.024",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_1_6",
+          "text": "p=0.035",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_1_12",
+          "text": "p=0.008",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_1_24",
+          "text": "p=0.078",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_25_48",
+          "text": "p=0.515",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:p:gain_1_48",
+          "text": "p=0.507",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:6",
+          "text": "Absolute-error gain after ECRRE calibration (MW)",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:8",
+          "text": "-300",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:10",
+          "text": "-200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:12",
+          "text": "-100",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:14",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:16",
+          "text": "100",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:18",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:20",
+          "text": "300",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:22",
+          "text": "400",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:24",
+          "text": "500",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:26",
+          "text": "600",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:28",
+          "text": "Recovery window (hours)",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:30",
+          "text": "1–3",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:32",
+          "text": "1–6",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:34",
+          "text": "1–12",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:36",
+          "text": "1–24",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:38",
+          "text": "25–48",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_main:text:40",
+          "text": "1–48",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq4_calibration_validation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:p:historical_oof_1_6",
+          "text": "p=0.035",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:p:chronological_holdout_1_6",
+          "text": "p=0.620",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:2",
+          "text": "校准后的绝对误差收益（MW）",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:4",
+          "text": "-600",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:6",
+          "text": "-400",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:8",
+          "text": "-200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:10",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:12",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:14",
+          "text": "400",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:16",
+          "text": "600",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:18",
+          "text": "评估切片",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:20",
+          "text": "历史事件分组样本外",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_calibration_validation:text:22",
+          "text": "时间留出",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    },
+    "rq4_cooling_refutation": {
+      "passed": true,
+      "records": [
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:p:cooling_1",
+          "text": "p=0.020",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:p:cooling_2",
+          "text": "p=0.021",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:p:cooling_3",
+          "text": "p=0.027",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:p:cooling_4",
+          "text": "p=0.824",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:interpretation",
+          "text": "正系数与保护性冷却预测方向相反",
+          "role": "note",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 6.5,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#61717D",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:5",
+          "text": "绝对残差系数（正值表示误差更大）",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:7",
+          "text": "-300",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:9",
+          "text": "-200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:11",
+          "text": "-100",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:13",
+          "text": "0",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:15",
+          "text": "100",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:17",
+          "text": "200",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:19",
+          "text": "300",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:21",
+          "text": "冷却测量",
+          "role": "axis",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 8.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:23",
+          "text": "温度下降",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:25",
+          "text": "温度与露点联合下降",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:27",
+          "text": "温度下降与控制项",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        },
+        {
+          "missing_glyphs": [],
+          "role_known": true,
+          "id": "rq4_cooling_refutation:text:29",
+          "text": "露点变化与控制项",
+          "role": "tick",
+          "family": [
+            "Noto Sans CJK SC"
+          ],
+          "size_pt": 7.0,
+          "weight": "normal",
+          "style": "normal",
+          "color": "#172936",
+          "resolved_font": "NotoSansCJKsc-Regular.otf",
+          "font_file_override": false,
+          "passed": true
+        }
+      ],
+      "scope": "Actual Matplotlib text attributes and font availability. Math semantic correctness and visual collisions still need review."
+    }
+  }
+}

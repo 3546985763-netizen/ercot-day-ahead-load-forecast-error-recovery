@@ -1,0 +1,13 @@
+path,window,check,estimate,ci_low,ci_high,p_boot_le_zero,n_events
+forecast_error_persistence,1_6,event_block_bootstrap,1.609661022007654,0.5776591193580277,2.6206552293409224,0.0,19
+forecast_error_persistence,1_6,1_99_percent_winsor,1.2611218052529816,,,,19
+forecast_error_persistence,1_6,leave_one_event_out_range,1.609661022007654,0.9547109407526057,1.9252407288132531,,19
+forecast_error_persistence,1_12,event_block_bootstrap,1.1497066040134976,0.42831142345224177,1.8628629107255592,0.0,19
+forecast_error_persistence,1_12,1_99_percent_winsor,0.9611518882560441,,,,19
+forecast_error_persistence,1_12,leave_one_event_out_range,1.1497066040134976,0.6581123262186274,1.3435590984208405,,19
+forecast_error_persistence,1_24,event_block_bootstrap,0.744997867755041,0.16118138195564968,1.356912380844553,0.001,19
+forecast_error_persistence,1_24,1_99_percent_winsor,0.6489641706579785,,,,19
+forecast_error_persistence,1_24,leave_one_event_out_range,0.744997867755041,0.3683375154750028,0.9678043988936912,,19
+forecast_error_persistence,25_48,event_block_bootstrap,0.2952206121054701,0.0758110082562996,0.5614467277069015,0.011,19
+forecast_error_persistence,25_48,1_99_percent_winsor,0.24231488666456766,,,,19
+forecast_error_persistence,25_48,leave_one_event_out_range,0.2952206121054701,0.24041361637200295,0.34895125295370943,,19

@@ -1,0 +1,9 @@
+exposure,window,check,spearman_rho,permutation_p_two_sided,result,rho_min,rho_max
+duration_h,1_6,1_99_percent_winsor,-0.7108437523965038,0.000999900009999,opposite_to_theory,,
+duration_h,1_6,leave_one_event_out,-0.7096731193130615,,all_loo_correlations_negative,-0.8483281475979757,-0.6660376354405315
+duration_h,1_12,1_99_percent_winsor,-0.7138304908519512,0.0004999500049995,opposite_to_theory,,
+duration_h,1_12,leave_one_event_out,-0.7126821174919854,,all_loo_correlations_negative,-0.8340505350156817,-0.6780599754304328
+duration_h,1_24,1_99_percent_winsor,-0.5445819783765932,0.020397960203979604,opposite_to_theory,,
+duration_h,1_24,leave_one_event_out,-0.5435184143832685,,all_loo_correlations_negative,-0.6436823672517601,-0.4736801956021109
+duration_h,25_48,1_99_percent_winsor,-0.0029867384554474945,0.992000799920008,not_conclusive,,
+duration_h,25_48,leave_one_event_out,-0.0031283521676990244,,mixed,-0.14547031387780562,0.0701982618629461

@@ -1,0 +1,233 @@
+{
+  "signature": "f9e6f0f76303c8f859098f7166938ee91d76322fe35d481552d768aff341cab9",
+  "figures": {
+    "rq2_recovery_main": {
+      "svg": "rq2_recovery_main.svg",
+      "object_ids": [
+        "rq2_recovery_main:uncertainty:compound",
+        "rq2_recovery_main:mean:compound",
+        "rq2_recovery_main:uncertainty:control",
+        "rq2_recovery_main:mean:control",
+        "rq2_recovery_main:uncertainty:hot_only",
+        "rq2_recovery_main:mean:hot_only",
+        "rq2_recovery_main:zero"
+      ],
+      "dataset_id": "ds_rq2_recovery",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq2_robustness_abs": {
+      "svg": "rq2_robustness_abs.svg",
+      "object_ids": [
+        "rq2_robustness_abs:estimate:robust_1",
+        "rq2_robustness_abs:p:robust_1",
+        "rq2_robustness_abs:estimate:robust_2",
+        "rq2_robustness_abs:p:robust_2",
+        "rq2_robustness_abs:estimate:robust_3",
+        "rq2_robustness_abs:p:robust_3",
+        "rq2_robustness_abs:estimate:robust_4",
+        "rq2_robustness_abs:p:robust_4",
+        "rq2_robustness_abs:estimate:robust_5",
+        "rq2_robustness_abs:p:robust_5",
+        "rq2_robustness_abs:zero"
+      ],
+      "dataset_id": "ds_rq2_robust",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq2_validation_abs": {
+      "svg": "rq2_validation_abs.svg",
+      "object_ids": [
+        "rq2_validation_abs:estimate:validation_1",
+        "rq2_validation_abs:note:validation_1",
+        "rq2_validation_abs:estimate:validation_2",
+        "rq2_validation_abs:note:validation_2",
+        "rq2_validation_abs:estimate:validation_3",
+        "rq2_validation_abs:note:validation_3",
+        "rq2_validation_abs:estimate:validation_4",
+        "rq2_validation_abs:note:validation_4",
+        "rq2_validation_abs:zero"
+      ],
+      "dataset_id": "ds_rq2_validation",
+      "claim_ids": [
+        "c_rq2_recovery"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq3_persistence_main": {
+      "svg": "rq3_persistence_main.svg",
+      "object_ids": [
+        "rq3_persistence_main:trajectory",
+        "rq3_persistence_main:estimate:1_6",
+        "rq3_persistence_main:p:1_6",
+        "rq3_persistence_main:estimate:1_12",
+        "rq3_persistence_main:p:1_12",
+        "rq3_persistence_main:estimate:1_24",
+        "rq3_persistence_main:p:1_24",
+        "rq3_persistence_main:estimate:25_48",
+        "rq3_persistence_main:p:25_48",
+        "rq3_persistence_main:zero"
+      ],
+      "dataset_id": "ds_rq3_persist_main",
+      "claim_ids": [
+        "c_rq3_persistence"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq3_persistence_validation": {
+      "svg": "rq3_persistence_validation.svg",
+      "object_ids": [
+        "rq3_persistence_validation:estimate:2019_2021",
+        "rq3_persistence_validation:p:2019_2021",
+        "rq3_persistence_validation:estimate:2023_2024",
+        "rq3_persistence_validation:p:2023_2024",
+        "rq3_persistence_validation:zero"
+      ],
+      "dataset_id": "ds_rq3_persist_validation",
+      "claim_ids": [
+        "c_rq3_persistence"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq3_thermal_refutation": {
+      "svg": "rq3_thermal_refutation.svg",
+      "object_ids": [
+        "rq3_thermal_refutation:rho:duration_h",
+        "rq3_thermal_refutation:rho:moisture_load_degree_h",
+        "rq3_thermal_refutation:rho:joint_heat_moisture_load",
+        "rq3_thermal_refutation:zero"
+      ],
+      "dataset_id": "ds_rq3_thermal",
+      "claim_ids": [
+        "c_rq3_thermal"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq4_calibration_main": {
+      "svg": "rq4_calibration_main.svg",
+      "object_ids": [
+        "rq4_calibration_main:estimate:gain_1_3",
+        "rq4_calibration_main:p:gain_1_3",
+        "rq4_calibration_main:estimate:gain_1_6",
+        "rq4_calibration_main:p:gain_1_6",
+        "rq4_calibration_main:estimate:gain_1_12",
+        "rq4_calibration_main:p:gain_1_12",
+        "rq4_calibration_main:estimate:gain_1_24",
+        "rq4_calibration_main:p:gain_1_24",
+        "rq4_calibration_main:estimate:gain_25_48",
+        "rq4_calibration_main:p:gain_25_48",
+        "rq4_calibration_main:estimate:gain_1_48",
+        "rq4_calibration_main:p:gain_1_48",
+        "rq4_calibration_main:zero"
+      ],
+      "dataset_id": "ds_rq4_calibration",
+      "claim_ids": [
+        "c_rq4_calibration"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq4_calibration_validation": {
+      "svg": "rq4_calibration_validation.svg",
+      "object_ids": [
+        "rq4_calibration_validation:estimate:historical_oof_1_6",
+        "rq4_calibration_validation:p:historical_oof_1_6",
+        "rq4_calibration_validation:estimate:chronological_holdout_1_6",
+        "rq4_calibration_validation:p:chronological_holdout_1_6",
+        "rq4_calibration_validation:zero"
+      ],
+      "dataset_id": "ds_rq4_calibration_validation",
+      "claim_ids": [
+        "c_rq4_calibration"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    },
+    "rq4_cooling_refutation": {
+      "svg": "rq4_cooling_refutation.svg",
+      "object_ids": [
+        "rq4_cooling_refutation:estimate:cooling_1",
+        "rq4_cooling_refutation:p:cooling_1",
+        "rq4_cooling_refutation:estimate:cooling_2",
+        "rq4_cooling_refutation:p:cooling_2",
+        "rq4_cooling_refutation:estimate:cooling_3",
+        "rq4_cooling_refutation:p:cooling_3",
+        "rq4_cooling_refutation:estimate:cooling_4",
+        "rq4_cooling_refutation:p:cooling_4",
+        "rq4_cooling_refutation:zero",
+        "rq4_cooling_refutation:interpretation"
+      ],
+      "dataset_id": "ds_rq4_cooling",
+      "claim_ids": [
+        "c_rq4_cooling"
+      ],
+      "entity_ids": [],
+      "raster_structure_content": false
+    }
+  },
+  "files": {
+    "rq2_recovery_main.svg": "54d3f53c6f7fa6c5edc705431905207e6c57b817f2922925dd7f20b71ab9288f",
+    "rq2_recovery_main.pdf": "1b18fc2ddc77fbcf3a64e91a1609d466cf7b22af53111cacf7f5a5d0d269d501",
+    "rq2_recovery_main.png": "35d5ddfbc480a01aa6090a4d7427d0e0d7a7de9016cab55e29614d20f6bb7525",
+    "rq2_recovery_main.layout.json": "ce2cd5538187411a875646db111018e905976f43649499d8e02dcf849b1a7ff1",
+    "rq2_robustness_abs.svg": "2a1aa085cd2ef4db8c1b2e6eed0708c26ad2322a7239f3a271bcaa3e74eefa32",
+    "rq2_robustness_abs.pdf": "34db0a83f267c3b0751abfa4f5844a06d2c1f7f421f715c01382ab6407bba800",
+    "rq2_robustness_abs.png": "88343a00275446722bc7f3cbceac5a122442e40b36044182f78834a55968e872",
+    "rq2_robustness_abs.layout.json": "6186f985e4fe631b950b18ec37a589a7af4d535112d8e38fae34495d888cff6b",
+    "rq2_validation_abs.svg": "192d4d530f111685d01fa4917755fe265864960782e7932d30bda673306e20e0",
+    "rq2_validation_abs.pdf": "3b99ecbcbac340eeaba2d2bf5a7f7091e5f27ffa9daf24bcb6a7dd56686ba870",
+    "rq2_validation_abs.png": "e1b45052015b92ba46a24062d8807812f6a1e0b08fe244ce5e0535f55bc3277c",
+    "rq2_validation_abs.layout.json": "afba0e2fec52778b417d34c10104ada3e33a60e1a7c4585e87e6f11c038aafac",
+    "rq3_persistence_main.svg": "ce67fba702c5f95eda75a81368921acdb5703819140edab31a0ca76d4a1282b7",
+    "rq3_persistence_main.pdf": "39aac5a0fc49818b7dd01b210fc238c7225e43cc7af0beabfeb8a849d5e74bfc",
+    "rq3_persistence_main.png": "60b4e30089bf9264a31e508ffb0f77c303f504a3d163510c9039cbe134a62ebf",
+    "rq3_persistence_main.layout.json": "fa98711ba715d24dbadeb11aba5e753349ea3ed705c325e7ab1151578b31ee9c",
+    "rq3_persistence_validation.svg": "bea0336f2de68e5d3379caf6c8b4ecd7f0e0a6c4e13c42a1da59186c39278592",
+    "rq3_persistence_validation.pdf": "a59a7c5f1f65494694f5c06ed4cece91f8df04889af603054f81b2efdb7399c2",
+    "rq3_persistence_validation.png": "77723642fde18aa49359ae7bec317a1d2feb7d018b7006cc722854f73a38ec8b",
+    "rq3_persistence_validation.layout.json": "94755b2795bfe970ac8bb3a0e6c5c193d7420a153ced29f06db0c6acd648c7fb",
+    "rq3_thermal_refutation.svg": "69b5415240ee63f1ddfedd0d41eeb62284dbc94cde2588422e283dc32821cf7e",
+    "rq3_thermal_refutation.pdf": "8aaf806485110c1f37ee224cbebd85b5268269302ea8ab9c725e6a5749afe146",
+    "rq3_thermal_refutation.png": "fa7f031645276bb1c6f43865fe3dc5341da1174350056b23a741b688ab0257b0",
+    "rq3_thermal_refutation.layout.json": "614b27f35c1f25997da2936367d188ce53c4b2195f027fc1ef7da6bdde7f3c5e",
+    "rq4_calibration_main.svg": "dabcdfef608d0db92435b274f4c0438750405a31176fcaa05efc668a8b730c76",
+    "rq4_calibration_main.pdf": "9407a285b76cff3d462a88187ab373b37c712c3481a388af6f3bb193fa70e307",
+    "rq4_calibration_main.png": "55b303ae7bc104ab634c596f3ffd7b83d90f42c1c572133eb42aec86251fdaaf",
+    "rq4_calibration_main.layout.json": "9e40c507429750cee5a26e655bddd0eb24c603089169536843aced5c434740f8",
+    "rq4_calibration_validation.svg": "1ecdf9c8a5a4a47183baecc606940b860267934862f7ae01ade56a6bb7f9b9c2",
+    "rq4_calibration_validation.pdf": "6b454fb3071050bf640ef04333a4e5b8d938724274acc429843bed3540961ec5",
+    "rq4_calibration_validation.png": "866a764346f8fe5ae84933093caaf8cf1826e9391c5ea456cbdff86e7d2dc36d",
+    "rq4_calibration_validation.layout.json": "3df087b071469a6db930e970a4dbb51cf0994bba64709b03ab4f4b69db643d1a",
+    "rq4_cooling_refutation.svg": "c583f69879ee7d72cc93f32793ef8dfe2008abc9febca2b8eff60105610a90d3",
+    "rq4_cooling_refutation.pdf": "e54cbeadf545dcf57e7b5eb8e289729f2365a704aa0a567039892e9450104cae",
+    "rq4_cooling_refutation.png": "cb7fc5413ccffef97fe7db8bf4d3585821960b5cabe0fe27fbdf51183fd6f459",
+    "rq4_cooling_refutation.layout.json": "e0e81474a873460915f39f850a03a73cb126a1a242e97f923c510b01405dfab6",
+    "captions.md": "4a858a8e208b97da214f05374ed505589db3fbb65f7edc276cffe0f73429422d",
+    "source-spec.json": "7052c3d751aa4d8b40e4614f08f94fae62b94d888c3b8848c387d40204c0ad76",
+    "typography.json": "fad06ec9dbc929792ead22022978669b9014080b4c901c564ff66db4ba64d6ec"
+  },
+  "generator_files": {
+    "code/figures/energy_network.py": "34a2a82edd4f74c561b5e4268e00190f27c17fd19f7661a6b72b9d8245fc3832",
+    "code/figures/figure_recipes.py": "6dbe5bcc97f4c471ad0e3956e106b135a86ca2e2fa937ed691aae6f254feb574",
+    "code/figures/localize_supplementary_figures.py": "0d8d88d76e3720ad2b5da4b0b894df7aa5aa446b6f8582fb15ee6824262310ce",
+    "code/figures/narrative_scene.py": "a5db60ad32367f1bddd32e5d8d9c88479c3d5fd643eb1d4002bce7ced736bab7",
+    "code/figures/render_paper.py": "5c7b1e6af7014a56013014b10911b72ea335f7968832e5cc0fd2da01e2d956d8",
+    "code/figures/research.py": "8481f0b838c676db9590e7777c9c4cc0df631f020ebb17d687b4f6c8aa22d6ac",
+    "code/figures/scene_layout.py": "9e8f9e8bb13ba787d42602c52c4dd199144ea05af0be92177a31f48ce46c1498",
+    "code/figures/scientific_backends.py": "78d2aef981ab57dc6e27d2585b54c96c580424de7712034eefef2528b1997151"
+  },
+  "typography": {
+    "passed": true,
+    "profile": "code/figures/style-profile.json"
+  }
+}

@@ -1,0 +1,446 @@
+% =========================================================
+% 中文学术论文补充材料 LaTeX 空白模板
+% 编译方式：XeLaTeX
+% 结构：标题、补充内容
+% =========================================================
+
+\documentclass[UTF8,a4paper,zihao=-4,fontset=fandol]{ctexart}
+
+% =========================================================
+% 页面设置
+% =========================================================
+\usepackage[
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+
+% =========================================================
+% 字体、段落与行距
+% =========================================================
+\usepackage{setspace}
+\setstretch{1.5}              % 正文 1.5 倍行距
+\setlength{\parindent}{2em}   % 首行缩进 2 个汉字
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0pt}     % 段前段后不额外空行
+
+% =========================================================
+% 常用宏包
+% =========================================================
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+% =========================================================
+% 超链接设置
+% =========================================================
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black
+}
+
+% =========================================================
+% 标题格式设置
+% =========================================================
+\ctexset{
+    section = {
+        format = \zihao{-3}\heiti\bfseries,
+        name = {},
+        number = \arabic{section},
+        aftername = \quad,
+        beforeskip = 18pt,
+        afterskip = 12pt
+    },
+    subsection = {
+        format = \zihao{4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection},
+        aftername = \quad,
+        beforeskip = 14pt,
+        afterskip = 8pt
+    },
+    subsubsection = {
+        format = \zihao{-4}\heiti\bfseries,
+        name = {},
+        number = \arabic{section}.\arabic{subsection}.\arabic{subsubsection},
+        aftername = \quad,
+        beforeskip = 10pt,
+        afterskip = 6pt
+    }
+}
+
+% =========================================================
+% 图表格式
+% =========================================================
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    labelsep=quad
+}
+
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+
+% =========================================================
+% 摘要标题设置
+% =========================================================
+\renewcommand{\abstractname}{摘要}
+
+% =========================================================
+% 页眉页脚
+% =========================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% =========================================================
+% 补充材料标题
+% =========================================================
+\title{
+    \zihao{2}\heiti 补充材料
+}
+
+\author{}
+\date{}
+
+% =========================================================
+% 补充材料图表编号
+% =========================================================
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+% =========================================================
+% 正文开始
+% =========================================================
+\begin{document}
+
+\section{补充结果}
+
+本补充材料报告正文的统计明细、稳健性分析和时间切片。主事件样本包含 19 个完整复合湿热事件和 912 个事件后小时。替代事件阈值、各时间切片和时间留出测试的样本量分别在对应表图中列出。
+
+\subsection{方法创新的完整比较}
+
+\begin{table}[H]
+\centering
+\caption{经典模型的事件配对 MAE 比较和时间留出结果}
+\label{tab:s1}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+比较模型 & \shortstack[r]{MAE 优势\\（MW）} & 95\% CI（MW） & \shortstack[r]{bootstrap\\\(p\)} & \shortstack[r]{ECRRE 的 MAE\\较低的事件数} & \shortstack[r]{符号检验\\\(p\)} \\
+\midrule
+Random Forest & 41.59 & [9.85, 72.79] & 0.015 & 14 & 0.0636 \\
+Event-type Relative Profile & 42.21 & [12.98, 73.88] & <0.001 & 14 & 0.0636 \\
+Global Mean & 44.15 & [2.52, 83.05] & 0.035 & 13 & 0.1671 \\
+Histogram-based Gradient Boosting & 90.74 & [41.46, 143.18] & <0.001 & 15 & 0.0192 \\
+Ordinary Least Squares (OLS) & 185.92 & [65.55, 306.09] & <0.001 & 15 & 0.0192 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.4em}
+\begin{tabular}{lrrrr}
+\toprule
+时间留出模型 & MAE（MW） & RMSE（MW） & \(R^2\) & 残差符号预测准确率 \\
+\midrule
+Ordinary Least Squares (OLS) & 811.34 & 1115.53 & 0.0220 & 0.6302 \\
+Random Forest & 838.69 & 1063.56 & 0.1110 & 0.6146 \\
+ECRRE & 848.20 & 1088.55 & 0.0687 & 0.5781 \\
+Histogram-based Gradient Boosting & 876.01 & 1089.42 & 0.0672 & 0.5521 \\
+Global Mean & 887.98 & 1128.28 & -0.0005 & 0.4167 \\
+Event-type Relative Profile & 901.98 & 1163.39 & -0.0638 & 0.5313 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：第一部分以完整事件为单位进行配对重抽样，样本共 19 个事件。第二部分为 192 个后期事件小时的时间留出结果。两部分均沿用正文表 1 的五个基准。}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{ECRRE 消融实验的汇总结果}
+\label{tab:s2}
+\scriptsize
+\begin{tabular}{lrrrrr}
+\toprule
+模型设定 & MAE（MW） & RMSE（MW） & \(R^2\) & 残差符号预测准确率 & \shortstack[r]{平均误差\\（MW）} \\
+\midrule
+完整 ECRRE & 940.25 & 1302.86 & 0.0391 & 0.5757 & 10.32 \\
+移除稳健恢复曲线 & 967.54 & 1306.55 & 0.0336 & 0.5658 & -77.56 \\
+移除天气特征 & 941.45 & 1309.99 & 0.0285 & 0.5702 & -28.23 \\
+固定模型权重（移除动态门控） & 941.79 & 1304.91 & 0.0361 & 0.5757 & -1.70 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：四种模型设定均合并五折的全部 912 个样本外小时预测计算指标，每个小时权重相同。四折各包含 192 个小时，一折包含 144 个小时。RMSE 根据全部平方误差计算，\(R^2\)根据全部观测的总离差平方和计算。}
+\end{table}
+
+\subsection{事件后恢复现象的稳健性与切片检验}
+
+\begin{table}[H]
+\centering
+\caption{事件后恢复主分析的完整估计}
+\label{tab:s3}
+\scriptsize
+\begin{tabular}{lrrrrr}
+\toprule
+指标与比较 & 事件数 & 控制数 & 估计值 & 95\% CI & \(p\) \\
+\midrule
+有符号残差，早期减匹配控制（MW） & 19 & 73 & -55.08 & [-470.11, 360.74] & 0.833 \\
+有符号残差累计量，早期减匹配控制（MWh） & 19 & 73 & -1321.97 & [-11975.96, 9119.53] & 0.799 \\
+有符号残差，较晚减匹配控制（MW） & 19 & 73 & -77.39 & [-584.28, 428.06] & 0.786 \\
+有符号残差，早期减事件前基线（MW） & 19 & -- & -467.19 & [-831.26, -103.12] & 0.0148 \\
+有符号残差，较晚减事件前基线（MW） & 19 & -- & -717.39 & [-1125.05, -309.72] & 0.00165 \\
+绝对误差，P80$\times$P70早期减匹配控制（MW） & 14 & -- & +764.68 & [263.01, 1289.92] & 0.003 \\
+绝对误差，P80$\times$P70早期减事件前基线（MW） & 14 & -- & +1164.20 & -- & 0.00256 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：有符号残差采用 P90 温度与 P75 露点，早期为第 1--24 小时，较晚为第 25--48 小时。第 1--6 小时的绝对误差采用 P80 温度与 P70 露点。分位阈值、参照和结果指标应成对解读。}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{事件阈值、缩尾、站点质量和切片结果}
+\label{tab:s4}
+\scriptsize
+\begin{tabular}{p{3.1cm}r r r r}
+\toprule
+分析设定 & 事件数 & 指标估计（MW） & 95\% CI & \(p\) \\
+\midrule
+P80$\times$P65 阈值 & 14 & +442.10 & [-334.18, 1112.21] & 0.2385 \\
+P85$\times$P70 阈值 & 12 & +14.99 & [-562.51, 730.35] & 0.9570 \\
+P90$\times$P70 阈值 & 7 & +1011.10 & [-64.98, 2099.25] & 0.0675 \\
+1\%/99\% 缩尾 & 14 & +807.44 & [343.60, 1305.69] & 0.0015 \\
+站点数不低于中位数 & 13 & +1024.58 & [15.77, 1964.21] & 0.0485 \\
+2019--2021 切片 & 7 & +1400.25 & -- & 0.04260 \\
+2023--2024 切片 & 5 & +1262.21 & -- & 0.01570 \\
+偶数事件切片 & 7 & +909.97 & -- & 0.01393 \\
+奇数事件切片 & 7 & +1418.42 & -- & 0.04898 \\
+训练阈值，2019--2021 & 9 & +986.53 & -- & 0.10113 \\
+训练阈值，2023--2024 & 3 & +1584.64 & -- & 0.02321 \\
+训练阈值，偶数事件 & 9 & +1009.28 & -- & 0.08265 \\
+训练阈值，奇数事件 & 4 & +1296.36 & -- & 0.07926 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：前五行为稳健性规格，之后为全暖季阈值切片和使用 2019--2022 年数据估计阈值的复核。前五行报告 bootstrap \(p\) 值，切片报告 \(t\) 检验 \(p\) 值。}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_rq2_robustness_abs}
+\caption{事件后早期绝对误差的测量稳健性。点为相对匹配非事件窗口的变化，误差棒为 95\% bootstrap 置信区间。各规格的事件数不同，完整数值见表S4。}
+\label{fig:s1}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_rq2_validation_abs}
+\caption{采用全暖季阈值的早期绝对误差切片结果。点为第 1--6 小时相对匹配非事件窗口的变化。图中“独立切片”指同一研究样本的分组，阈值估计包含这些切片的数据。标注为事件数和 \(t\) 检验 \(p\) 值。}
+\label{fig:s2}
+\end{figure}
+
+\subsection{形成机制的完整统计结果}
+
+\begin{table}[H]
+\centering
+\caption{预测误差状态持续性的主分析、稳健性和时间切片}
+\label{tab:s5}
+\scriptsize
+\begin{tabular}{lrrrrr}
+\toprule
+窗口或检查 & 事件数 & 传导系数 & 区间或范围 & 聚类 \(p\) & 说明 \\
+\midrule
+早期 1--6 h 主分析 & 19 & 1.610 & [0.498, 2.721] & 0.00454 & 正向传导 \\
+早期至中期 1--12 h 主分析 & 19 & 1.150 & [0.345, 1.955] & 0.00511 & 正向传导 \\
+第 1--24 小时 & 19 & 0.745 & [0.096, 1.394] & 0.02437 & 正向传导 \\
+较晚 25--48 h 主分析 & 19 & 0.295 & [0.109, 0.481] & 0.00187 & 正向，点估计较小 \\
+早期区块 bootstrap & 19 & 1.610 & [0.578, 2.621] & -- & 重抽样估计均为正 \\
+早期 1\%/99\% 缩尾 & 19 & 1.261 & -- & -- & 方向保持 \\
+早期逐事件剔除 & 19 & 1.610 & [0.955, 1.925] & -- & 所有剔除均为正 \\
+2019--2021 时间切片 & 10 & 0.333 & [-0.144, 0.810] & 0.171 & 精度有限 \\
+2023--2024 时间切片 & 9 & 0.897 & [0.074, 1.721] & 0.0327 & 支持传导 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：逐事件剔除行列出各次估计的范围，其余区间为 95\% 置信区间。}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_rq3_persistence_validation}
+\caption{预测误差状态持续性的时间切片验证。点为基线传导系数，误差棒为按事件聚类的 95\% 置信区间。两组均估计第 1--24 小时的系数。2023--2024 年的区间在零以上，2019--2021 年的区间包含零。}
+\label{fig:s3}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{热惯性和湿度热应激候选的事件级秩相关}
+\label{tab:s6}
+\scriptsize
+\begin{tabular}{llrrrr}
+\toprule
+暴露 & 窗口 & 事件数 & Spearman \(\rho\) & 置换 \(p\) & Holm \(p\) \\
+\midrule
+事件持续时间 & 早期 1--6 h & 19 & -0.711 & 0.00095 & 0.01045 \\
+事件持续时间 & 早期至中期 1--12 h & 19 & -0.714 & 0.00080 & 0.00960 \\
+事件持续时间 & 1--24 h & 19 & -0.545 & 0.01705 & 0.11934 \\
+事件持续时间 & 25--48 h & 19 & -0.003 & 0.99195 & 1.00000 \\
+累计露点超额 & 早期 1--6 h & 19 & -0.712 & 0.00125 & 0.01250 \\
+累计露点超额 & 早期至中期 1--12 h & 19 & -0.638 & 0.00415 & 0.03735 \\
+累计露点超额 & 1--24 h & 19 & -0.561 & 0.01295 & 0.10359 \\
+累计露点超额 & 25--48 h & 19 & -0.029 & 0.90875 & 1.00000 \\
+联合热湿负荷 & 早期 1--6 h & 19 & -0.486 & 0.03610 & 0.20519 \\
+联合热湿负荷 & 早期至中期 1--12 h & 19 & -0.493 & 0.03420 & 0.20519 \\
+联合热湿负荷 & 1--24 h & 19 & -0.458 & 0.04860 & 0.20519 \\
+联合热湿负荷 & 25--48 h & 19 & +0.054 & 0.82476 & 1.00000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{figure_rq3_thermal_refutation}
+\caption{热惯性和湿度热应激候选的事件级相关。曲线表示暴露与事件后过预测的 Spearman 相关，负向早期相关与理论预测的正向梯度相反。图中未绘制置信区间，显著性以原始双侧置换和 Holm 校正结果为准。}
+\label{fig:s4}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{完整事件窗口的气象观测覆盖}
+\label{tab:s7}
+\begin{tabular}{p{5.0cm}p{7.5cm}}
+\toprule
+覆盖指标 & 结果 \\
+\midrule
+完整事件数 & 19 \\
+每个完整事件窗口的有效站点数 & 5 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：按完整事件窗口统计有效站点，覆盖率为 100\%。}
+\end{table}
+
+\subsection{缓解机制的完整统计结果}
+
+\begin{table}[H]
+\centering
+\caption{ECRRE 校准收益、阶段比较和时间留出}
+\label{tab:s8}
+\scriptsize
+\begin{tabular}{lrrrrr}
+\toprule
+窗口与指标 & 事件数 & 平均收益 & 95\% CI & bootstrap \(p\) & 单位 \\
+\midrule
+1--3 h，绝对误差 & 19 & +204.42 & [21.96, 376.74] & 0.0239 & MW \\
+1--3 h，平方误差 & 19 & +790845.76 & [278347.40, 1307034.97] & 0.0015 & MW\(^{2}\) \\
+1--6 h，绝对误差 & 19 & +130.08 & [8.41, 250.45] & 0.0355 & MW \\
+1--6 h，平方误差 & 19 & +509857.35 & [129356.68, 889176.85] & 0.0080 & MW\(^{2}\) \\
+1--12 h，绝对误差 & 19 & +82.64 & [20.59, 145.38] & 0.0078 & MW \\
+1--12 h，平方误差 & 19 & +248223.13 & [38237.19, 475381.78] & 0.0240 & MW\(^{2}\) \\
+1--24 h，绝对误差 & 19 & +43.64 & [-6.28, 91.38] & 0.0776 & MW \\
+1--24 h，平方误差 & 19 & +159679.65 & [13373.54, 317547.89] & 0.0397 & MW\(^{2}\) \\
+25--48 h，绝对误差 & 19 & -17.31 & [-69.55, 30.87] & 0.5147 & MW \\
+25--48 h，平方误差 & 19 & -19858.19 & [-178744.76, 142330.93] & 0.8110 & MW\(^{2}\) \\
+全恢复窗口，绝对误差 & 19 & +13.17 & [-27.03, 49.92] & 0.5068 & MW \\
+全恢复窗口，平方误差 & 19 & +69910.73 & [-39246.44, 180728.85] & 0.2164 & MW\(^{2}\) \\
+时间留出，1--6 h绝对误差 & 4 & -33.82 & [-332.33, 264.68] & 0.6196 & MW \\
+时间留出，1--6 h平方误差 & 4 & -44655.53 & [-738299.30, 701619.71] & 0.8869 & MW\(^{2}\) \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.4em}
+\begin{tabular}{lrrr}
+\toprule
+第 1--6 小时的比较模型 & MAE 差异（MW） & 95\% CI（MW） & bootstrap \(p\) \\
+\midrule
+Event-type Relative Profile & +156.68 & [7.06, 305.59] & 0.0378 \\
+Global Mean & +139.37 & [-1.76, 275.02] & 0.0484 \\
+Histogram-based Gradient Boosting & -19.46 & [-198.32, 148.88] & 0.8256 \\
+Ordinary Least Squares (OLS) & +30.07 & [-164.78, 223.35] & 0.7657 \\
+Random Forest & -31.79 & [-143.74, 86.16] & 0.6010 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：校准收益为校准前误差减去校准后误差。阶段性比较采用正文表 1 所列的五个基准，MAE 差异为基准模型 MAE 减去 ECRRE MAE。第 1--6 小时绝对误差校准收益的事件配对 \(t\) 检验 \(p=0.0597\)，符号检验 \(p=0.1671\)。}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_rq4_calibration_validation}
+\caption{ECRRE 校准的时间留出验证。按事件分组的样本外测试中，第 1--6 小时绝对误差收益的点估计为正。后期 4 个事件的时间留出点估计为负，区间包含零。误差棒为事件 bootstrap 95\% 置信区间。}
+\label{fig:s5}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{快速天气冷却候选的回归和阶段置换结果}
+\label{tab:s9}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+冷却测量与结果 & 估计系数 & 95\% CI & 聚类 \(p\) & 事件数 & 判断 \\
+\midrule
+温度下降--绝对残差（MW/°C） & +88.32 & [14.04, 162.60] & 0.0198 & 19 & 方向反于保护性预测 \\
+温度下降--平方残差（MW\(^{2}\)/°C） & +364516.12 & [29647.09, 699385.15] & 0.0329 & 19 & 方向反于保护性预测 \\
+温度与露点联合下降--绝对残差 & +93.94 & [13.94, 173.93] & 0.0214 & 19 & 方向反于保护性预测 \\
+联合下降--平方残差（MW\(^{2}\)/°C） & +354746.21 & [72337.58, 637154.84] & 0.0138 & 19 & 方向反于保护性预测 \\
+1\%/99\% 缩尾温度下降--绝对残差 & +82.83 & [13.67, 152.00] & 0.0189 & 19 & 方向保持 \\
+加入控制项后温度下降--绝对残差 & +92.91 & [10.51, 175.31] & 0.0271 & 19 & 方向保持 \\
+加入控制项后露点变化--绝对残差 & -19.42 & [-190.67, 151.83] & 0.8241 & 19 & 精度有限 \\
+\midrule
+第 3 小时温度下降，平方误差阶段差异 & \(\rho=0.504\) & -- & 置换 \(p=0.0305\) & 19 & 方向反于保护性预测 \\
+第 3 小时联合下降，平方误差阶段差异 & \(\rho=0.547\) & -- & 置换 \(p=0.0180\) & 19 & 方向反于保护性预测 \\
+\bottomrule
+\end{tabular}
+
+\parbox{0.94\linewidth}{\footnotesize 注：联合冷却量为相对于事件后第 1 小时的气温下降量与露点下降量之和，单位为 °C。回归的标准误按事件聚类。阶段分析比较第 1--6 小时与第 25--48 小时的平方误差差值。19 个逐事件剔除的温度下降系数范围为 +67.06 至 +108.05 MW/°C。}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_rq4_cooling_refutation}
+\caption{快速天气冷却的保护性候选检验。系数表示事件和相对小时固定效应模型中冷却测量与绝对残差的关系，误差棒为按事件聚类的 95\% 置信区间。正系数表示冷却幅度较大时绝对残差往往较大。}
+\label{fig:s6}
+\end{figure}
+
+\subsection{补充比较与敏感性图件}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_s7_pairwise_mae}
+\caption{正文表 1 所列五个基准相对 ECRRE 的事件配对 MAE 优势。点为经典模型 MAE 减 ECRRE MAE，误差棒为 95\% 事件 bootstrap 区间，右侧标注 ECRRE MAE 较低的事件数和双侧 bootstrap \(p\) 值。正值表示 ECRRE 的 MAE 更低。}
+\label{fig:s7}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figure_s8_calibration_leave_one_out}
+\caption{ECRRE 校准的逐事件剔除稳健性。点为删除一个事件后对其余 18 个事件重新估计的 1--6 小时平方误差收益，误差棒为相应 95\% bootstrap 区间。19 个剔除结果的点估计均为正。}
+\label{fig:s8}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\linewidth]{figure_s9_threshold_grid}
+\caption{温度和露点分位阈值的敏感性网格。左图为复合湿热事件后第 1--24 小时的平均有符号残差，右图为候选事件数。两图的白色圆圈均标记 P90 温度与 P75 露点。左图的空白格表示没有可报告估计。}
+\label{fig:s9}
+\end{figure}
+
+\end{document}

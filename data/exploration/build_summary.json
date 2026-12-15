@@ -1,0 +1,12 @@
+{
+  "eia_rows": 52607,
+  "panel_rows": 52607,
+  "event_count": 8,
+  "censored_event_count": 3,
+  "weather_station_hours": 52608,
+  "weather_coverage_start": "2018-12-31 19:00:00-06:00",
+  "weather_coverage_end": "2024-12-31 18:00:00-06:00",
+  "temp_p95_train_2019_2022": 37.537749999999974,
+  "dew_p90_train_2019_2022": 22.22,
+  "post_window_rows": 270
+}

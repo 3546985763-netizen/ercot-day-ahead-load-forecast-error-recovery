@@ -1,0 +1,13 @@
+{
+  "eia_rows": 52601,
+  "panel_rows": 52601,
+  "window_rows": 912,
+  "episode_count": 35,
+  "complete_48h_episode_count": 19,
+  "weather_station_hours": 52602,
+  "temp_threshold_used": 33.88,
+  "dew_threshold_used": 20.90,
+  "strict_p95_p90_hour_count": 5,
+  "threshold_rule": "feasible_joint_P90_P75_after_P95_P90_zero",
+  "rebuild_check": "/tmp/erco_rebuild_check"
+}

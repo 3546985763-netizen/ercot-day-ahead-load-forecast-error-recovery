@@ -1,0 +1,19 @@
+{
+  "input": "data/processed/erco_hourly_feasible.csv",
+  "rows": 52601,
+  "candidate_episodes": 35,
+  "primary_rule": "feasible P90 temperature x P75 dew-point joint tail (all warm-season quantiles; strict P95xP90 retained as sparse audit)",
+  "thresholds": {
+    "temperature_c": 33.88,
+    "dewpoint_c": 20.9,
+    "strict_p95_p90_hours": 5
+  },
+  "usable_event_rows": 912,
+  "usable_event_ids": 19,
+  "main_effect_file": "results/reproduced/recovery/main_effects.csv",
+  "robustness_file": "results/reproduced/recovery/robustness.csv",
+  "validation_file": "results/reproduced/recovery/independent_validation.csv",
+  "method_file": "results/archived/method/method_benchmark.csv",
+  "ablation_file": "results/archived/method/ablation_results.csv",
+  "ecrre_application": "results/archived/method/ecrre_applied_event_analysis.csv"
+}

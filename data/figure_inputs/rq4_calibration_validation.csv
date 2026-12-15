@@ -1,0 +1,3 @@
+row_id,n_events,mean,ci_low,ci_high,p_boot,p_t,p_sign,analysis,window,metric,units
+historical_oof_1_6,19,130.0811243634333,8.41320279590341,250.45152385151735,0.0355,0.05966715538083746,0.1670684814453125,event_group_oof,1_6,gain_abs,MW
+chronological_holdout_1_6,4,-33.8223727914168,-332.326262480473,264.6815168976395,0.6196,0.8576929553485962,1.0,chronological_holdout_ecrre,1_6,gain_abs,MW

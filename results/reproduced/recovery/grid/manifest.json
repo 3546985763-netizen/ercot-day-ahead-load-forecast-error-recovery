@@ -1,0 +1,11 @@
+{
+  "input": "data/processed/erco_hourly_feasible.csv",
+  "rows": 52601,
+  "feasible_rule": "P90xP75",
+  "strict_p95_p90_hours": 5,
+  "compound_episodes": 22,
+  "compound_clean24": 9,
+  "compound_clean48": 12,
+  "hot_only_episodes": 242,
+  "matched_controls": 78
+}

@@ -1,0 +1,11 @@
+{
+  "input": "data/processed/erco_hourly_full.csv",
+  "threshold_rule": "all_year_P80xP70_measurement_sensitivity",
+  "temp_threshold": 31.56,
+  "dew_threshold": 20.56,
+  "candidate_hours": 910,
+  "episodes": 61,
+  "clean_1_6": 14,
+  "clean_1_24": 14,
+  "matched_controls": 241
+}

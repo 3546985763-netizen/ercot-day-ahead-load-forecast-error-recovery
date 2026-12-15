@@ -1,0 +1,7 @@
+# Python 3.12. Direct dependencies used by the analysis and figures.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+statsmodels==0.14.1
+scikit-learn==1.4.1.post1
+matplotlib==3.8.4

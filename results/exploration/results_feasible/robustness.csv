@@ -1,0 +1,5 @@
+n_event,n_control,estimate,ci_low,ci_high,p_value,robustness,variant
+0,0,,,,,alternative_threshold,p90_p90
+0,0,,,,,alternative_threshold,p95_p85
+1,5,,,,,winsorized_residual,p01_p99
+1,5,,,,,station_quality,above_median_station_count

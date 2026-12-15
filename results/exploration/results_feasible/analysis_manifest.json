@@ -1,0 +1,126 @@
+{
+  "input": "data/processed/erco_hourly_feasible.csv",
+  "n_hours": 52601,
+  "date_min": "2019-01-01 01:00:00",
+  "date_max": "2024-12-31 23:00:00",
+  "n_compound_episodes": 1,
+  "n_hot_only_episodes": 35,
+  "n_pseudo_controls": 5,
+  "thresholds": {},
+  "primary": [
+    {
+      "n_event": 1,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "metric": "mean_MW_1_24",
+      "specification": "primary_compound_vs_matched_control"
+    },
+    {
+      "n_event": 1,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "metric": "cum_MWh_1_24",
+      "specification": "primary_compound_vs_matched_control"
+    },
+    {
+      "n_event": 1,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "metric": "mean_MW_25_48",
+      "specification": "primary_compound_vs_matched_control"
+    },
+    {
+      "n_event": 1,
+      "n_control": 35,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "metric": "mean_MW_1_24",
+      "specification": "compound_vs_hot_only"
+    }
+  ],
+  "robustness": [
+    {
+      "n_event": 0,
+      "n_control": 0,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "robustness": "alternative_threshold",
+      "variant": "p90_p90"
+    },
+    {
+      "n_event": 0,
+      "n_control": 0,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "robustness": "alternative_threshold",
+      "variant": "p95_p85"
+    },
+    {
+      "n_event": 1,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "robustness": "winsorized_residual",
+      "variant": "p01_p99"
+    },
+    {
+      "n_event": 1,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "robustness": "station_quality",
+      "variant": "above_median_station_count"
+    }
+  ],
+  "validation": [
+    {
+      "n_event": 1,
+      "n_control": 0,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "validation": "leave_year_out_test_slice",
+      "held_out": 2019
+    },
+    {
+      "n_event": 0,
+      "n_control": 5,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "validation": "time_out_of_sample",
+      "held_out": ">2019"
+    },
+    {
+      "n_event": 0,
+      "n_control": 0,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "p_value": NaN,
+      "validation": "event_id_even_holdout",
+      "held_out": "even_episode_ids"
+    }
+  ]
+}

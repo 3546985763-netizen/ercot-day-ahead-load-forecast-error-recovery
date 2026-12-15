@@ -1,0 +1,5 @@
+row_id,validation,metric,n,mean,p_t,p_sign,source
+validation_1,2019_2021,abs_delta_1_6,7,1400.246180928512,0.0426049668886687,0.015625,P80xP70_measurement_sensitivity
+validation_2,2023_2024,abs_delta_1_6,5,1262.2060606060606,0.0157007627025426,0.0625,P80xP70_measurement_sensitivity
+validation_3,even_event_index,abs_delta_1_6,7,909.9703720882292,0.013927920424862,0.015625,P80xP70_measurement_sensitivity
+validation_4,odd_event_index,abs_delta_1_6,7,1418.4229949874684,0.0489815885346439,0.125,P80xP70_measurement_sensitivity

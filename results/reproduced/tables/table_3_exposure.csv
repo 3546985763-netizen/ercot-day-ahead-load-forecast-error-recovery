@@ -1,0 +1,4 @@
+path,exposure,exposure_label,window,n_events,spearman_rho,permutation_p_two_sided,directional_result,holm_p_family
+thermal_memory_accumulation,duration_h,event duration,1_6,19,-0.7108437523965038,0.0009499525023748,opposite_to_theory,0.0104494775261236
+thermal_memory_accumulation,moisture_load_degree_h,cumulative dew-point excess,1_6,19,-0.7117157332806074,0.0012499375031248,opposite_to_theory,0.0124993750312484
+thermal_memory_accumulation,joint_heat_moisture_load,joint heat-moisture load,1_6,19,-0.4859649122807017,0.0360981950902454,opposite_to_theory,0.2051897405129743

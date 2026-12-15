@@ -1,0 +1,5 @@
+n_event,n_control,estimate,ci_low,ci_high,p_value,robustness,variant,p_welch,event_mean,control_mean
+1,1,,,,,alternative_threshold,p90_p90,,,
+1,5,,,,,alternative_threshold,p95_p85,,,
+10,43,-18.552297567616165,-573.5898042331996,521.8792324032974,0.928,winsorized_residual,p01_p99,0.9498212303937745,-747.9728402032749,-729.4205426356588
+10,39,-235.8621606050953,-836.4188588615491,364.17922656299015,0.459,station_quality,above_median_station_count,0.47058011558522783,-684.3142363071711,-448.4520757020758

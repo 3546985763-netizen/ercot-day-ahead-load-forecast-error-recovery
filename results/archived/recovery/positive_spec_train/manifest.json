@@ -1,0 +1,12 @@
+{
+  "input": "data/processed/erco_hourly_full.csv",
+  "threshold_rule": "train_P80xP70_measurement_sensitivity",
+  "threshold_scope": "train",
+  "temp_threshold": 31.24,
+  "dew_threshold": 20.48,
+  "candidate_hours": 1061,
+  "episodes": 60,
+  "clean_1_6": 13,
+  "clean_1_24": 13,
+  "matched_controls": 238
+}

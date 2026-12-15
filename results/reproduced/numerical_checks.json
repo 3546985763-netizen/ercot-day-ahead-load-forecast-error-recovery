@@ -1,0 +1,195 @@
+{
+  "sample": {
+    "load_hours": 52601,
+    "weather_matched_hours": 52590,
+    "primary_candidates": 35,
+    "complete_events": 19,
+    "post_event_hours": 912,
+    "alternative_candidates": 61,
+    "alternative_complete_events": 14
+  },
+  "csv_comparisons": {
+    "erco_hourly_full": {
+      "rows": 52601,
+      "max_absolute_numeric_difference": 0.0,
+      "byte_identical": true
+    },
+    "erco_event_hourly": {
+      "rows": 912,
+      "max_absolute_numeric_difference": 0.0,
+      "byte_identical": true
+    },
+    "erco_events": {
+      "rows": 35,
+      "max_absolute_numeric_difference": 0.0,
+      "byte_identical": true
+    },
+    "rq2_recovery_profile": {
+      "rows": 144,
+      "max_absolute_numeric_difference": 4.547473508864641e-13
+    },
+    "rq2_robustness_abs": {
+      "rows": 5,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "rq2_validation_abs": {
+      "rows": 4,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "rq3_persistence_main": {
+      "rows": 4,
+      "max_absolute_numeric_difference": 2.503552920529728e-13
+    },
+    "rq3_persistence_validation": {
+      "rows": 2,
+      "max_absolute_numeric_difference": 6.808442698513772e-14
+    },
+    "rq3_thermal_refutation": {
+      "rows": 12,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "rq4_calibration_abs": {
+      "rows": 6,
+      "max_absolute_numeric_difference": 2.842170943040401e-14
+    },
+    "rq4_calibration_validation": {
+      "rows": 2,
+      "max_absolute_numeric_difference": 2.842170943040401e-14
+    },
+    "rq4_cooling_abs": {
+      "rows": 4,
+      "max_absolute_numeric_difference": 8.72546479513403e-12
+    },
+    "s8_leave_one_out": {
+      "rows": 19,
+      "max_absolute_numeric_difference": 2.9103830456733704e-11
+    },
+    "s9_threshold_grid": {
+      "rows": 30,
+      "max_absolute_numeric_difference": 2.842170943040401e-14
+    },
+    "recovery/positive_spec/effects": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/positive_spec/robustness": {
+      "rows": 5,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/positive_spec/independent_validation": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/positive_spec_train/effects": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/positive_spec_train/robustness": {
+      "rows": 5,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/positive_spec_train/independent_validation": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/grid_train/threshold_grid": {
+      "rows": 30,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/grid_train/effects": {
+      "rows": 14,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/grid_train/robustness": {
+      "rows": 6,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "recovery/grid_train/validation": {
+      "rows": 6,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/formation_mechanism_event": {
+      "rows": 19,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/formation_persistence_main": {
+      "rows": 4,
+      "max_absolute_numeric_difference": 2.503552920529728e-13
+    },
+    "mechanisms/formation_persistence_robustness": {
+      "rows": 12,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/formation_persistence_time_validation": {
+      "rows": 2,
+      "max_absolute_numeric_difference": 6.808442698513772e-14
+    },
+    "mechanisms/thermal_memory_refutation_main": {
+      "rows": 12,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/thermal_memory_refutation_robustness": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/formation_phase_profile": {
+      "rows": 9,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/mitigation_ecrre": {
+      "rows": 13,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/mitigation_ecrre_leave_one_out": {
+      "rows": 19,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "mechanisms/cooling_refutation": {
+      "rows": 26,
+      "max_absolute_numeric_difference": 3.026798367500305e-09
+    },
+    "mechanisms/cooling_event_phase_contrast": {
+      "rows": 8,
+      "max_absolute_numeric_difference": 0.0
+    }
+  },
+  "numeric_table_sections": {
+    "1": 6,
+    "2": 4,
+    "S1_pairwise": 5,
+    "S1_holdout": 6,
+    "S2": 4,
+    "S3": 7,
+    "S4": 13,
+    "S5": 9,
+    "S6": 12,
+    "S8_gains": 14,
+    "S8_phase": 5,
+    "S9_regression": 7,
+    "S9_phase": 2
+  },
+  "figure_exports": {
+    "1": "rq2_recovery_main",
+    "2": "rq3_persistence_main",
+    "3": "rq4_calibration_main",
+    "S1": "rq2_robustness_abs",
+    "S2": "rq2_validation_abs",
+    "S3": "rq3_persistence_validation",
+    "S4": "rq3_thermal_refutation",
+    "S5": "rq4_calibration_validation",
+    "S6": "rq4_cooling_refutation",
+    "S7": "figure_S7",
+    "S8": "figure_S8",
+    "S9": "figure_S9"
+  },
+  "archived_method_rows": [
+    "Table 1",
+    "Table 2",
+    "Table S1",
+    "Table S2",
+    "Figure S7",
+    "Table S8 phase and chronological results",
+    "Figure S5 chronological point"
+  ],
+  "scope": "CSV numerical and layout-file checks; see reproduction_report.md for specification discrepancies."
+}

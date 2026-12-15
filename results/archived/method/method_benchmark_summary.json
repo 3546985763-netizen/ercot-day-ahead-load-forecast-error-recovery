@@ -1,0 +1,189 @@
+{
+  "input": "data/processed/erco_event_hourly.csv",
+  "rows": 912,
+  "events": 19,
+  "censored_included": false,
+  "censored_rows": 0,
+  "event_types": [
+    "hot_humid"
+  ],
+  "relative_hour_range": [
+    1.0,
+    48.0
+  ],
+  "oof_metrics": [
+    {
+      "MAE": 940.2475582721556,
+      "RMSE": 1302.8559263055563,
+      "R2": 0.0390987549431987,
+      "SignAccuracy": 0.5756578947368421,
+      "MeanError": 10.320951555785557,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "ECRRE",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 981.8350666315006,
+      "RMSE": 1324.322500651881,
+      "R2": 0.007173212527359918,
+      "SignAccuracy": 0.5592105263157895,
+      "MeanError": -82.44448575270187,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "RandomForest",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 982.4585160818714,
+      "RMSE": 1382.5896418344369,
+      "R2": -0.08211288493832591,
+      "SignAccuracy": 0.5339912280701754,
+      "MeanError": 10.875977704678375,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "EventTypeRelativeProfile",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 982.4585160818714,
+      "RMSE": 1382.5896418344369,
+      "R2": -0.08211288493832591,
+      "SignAccuracy": 0.5339912280701754,
+      "MeanError": 10.875977704678375,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "RelativeHourProfile",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 984.3960000913743,
+      "RMSE": 1365.5886818164256,
+      "R2": -0.055664185196559135,
+      "SignAccuracy": 0.3717105263157895,
+      "MeanError": 10.875977704678423,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "GlobalMean",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 1030.9884554852022,
+      "RMSE": 1389.999436595334,
+      "R2": -0.09374282985049343,
+      "SignAccuracy": 0.5515350877192983,
+      "MeanError": -88.25037607949538,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "HistGradientBoosting",
+      "n": 912,
+      "folds": 5
+    },
+    {
+      "MAE": 1126.1720235565535,
+      "RMSE": 1477.948819516408,
+      "R2": -0.23653029331068232,
+      "SignAccuracy": 0.5109649122807017,
+      "MeanError": -263.2214119636473,
+      "MeanObservedResidual": -29.029605263157894,
+      "method": "OLS",
+      "n": 912,
+      "folds": 5
+    }
+  ],
+  "time_holdout_metrics": [
+    {
+      "MAE": 811.3378418516648,
+      "RMSE": 1115.5259898005547,
+      "R2": 0.02195806239393927,
+      "SignAccuracy": 0.6302083333333334,
+      "MeanError": 145.67811322374016,
+      "MeanObservedResidual": -49.765625,
+      "method": "OLS",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 838.6920444915181,
+      "RMSE": 1063.5586064995446,
+      "R2": 0.11096073161521103,
+      "SignAccuracy": 0.6145833333333334,
+      "MeanError": -58.04183135905305,
+      "MeanObservedResidual": -49.765625,
+      "method": "RandomForest",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 848.2000214752887,
+      "RMSE": 1088.553763096502,
+      "R2": 0.0686822971905664,
+      "SignAccuracy": 0.578125,
+      "MeanError": 31.934709676638438,
+      "MeanObservedResidual": -49.765625,
+      "method": "ECRRE",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 876.0050969499474,
+      "RMSE": 1089.4202915548585,
+      "R2": 0.067198981388227,
+      "SignAccuracy": 0.5520833333333334,
+      "MeanError": -177.3871056369627,
+      "MeanObservedResidual": -49.765625,
+      "method": "HistGradientBoosting",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 887.9791666666666,
+      "RMSE": 1128.2846078228667,
+      "R2": -0.0005422175498535076,
+      "SignAccuracy": 0.4166666666666667,
+      "MeanError": 26.265625,
+      "MeanObservedResidual": -49.765625,
+      "method": "GlobalMean",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 901.9753472222222,
+      "RMSE": 1163.3941237798008,
+      "R2": -0.06378000514623272,
+      "SignAccuracy": 0.53125,
+      "MeanError": 26.265625,
+      "MeanObservedResidual": -49.765625,
+      "method": "EventTypeRelativeProfile",
+      "n": 192,
+      "folds": 1
+    },
+    {
+      "MAE": 901.9753472222222,
+      "RMSE": 1163.3941237798008,
+      "R2": -0.06378000514623272,
+      "SignAccuracy": 0.53125,
+      "MeanError": 26.265625,
+      "MeanObservedResidual": -49.765625,
+      "method": "RelativeHourProfile",
+      "n": 192,
+      "folds": 1
+    }
+  ],
+  "best_classic": "RandomForest",
+  "event_table_threshold_rule": "feasible_joint_P90_P75_after_P95_P90_zero",
+  "event_table_strict_p95_p90_hour_count": 5,
+  "event_table_temp_threshold_p95": 35.44,
+  "event_table_dew_threshold_p90": 21.98,
+  "ecrre_vs_best_classic": {
+    "method_a": "ECRRE",
+    "method_b": "RandomForest",
+    "event_n": 19,
+    "mae_diff_a_minus_b": 41.58750835934493,
+    "ci_low": 9.853413955130046,
+    "ci_high": 72.78998568841881,
+    "p_two_sided": 0.015,
+    "prob_a_better": 0.9925,
+    "wins_a": 14,
+    "sign_test_p": 0.063568115234375
+  }
+}

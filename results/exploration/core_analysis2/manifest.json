@@ -1,0 +1,14 @@
+{
+  "input": "data/processed/erco_hourly_feasible.csv",
+  "rows": 52601,
+  "primary_rule": "P90xP75",
+  "temp_threshold": 33.44700000000001,
+  "dew_threshold": 20.825,
+  "strict_p95_p90_hours": 14,
+  "compound_episodes": 23,
+  "clean_1_24": 7,
+  "clean_1_48": 7,
+  "hot_only_episodes": 238,
+  "matched_controls": 79,
+  "ecrre_event_rows": 19
+}

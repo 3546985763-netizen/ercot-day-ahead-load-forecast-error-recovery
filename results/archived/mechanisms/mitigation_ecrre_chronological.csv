@@ -1,0 +1,3 @@
+n_events,mean,ci_low,ci_high,p_boot,p_t,p_sign,analysis,window,metric,units
+4,-44655.52833853447,-738299.2954232378,701619.7139964455,0.8869,0.9273128924661959,1.0,chronological_holdout_ecrre,1_6,gain_sq,MW^2
+4,-33.8223727914168,-332.326262480473,264.6815168976395,0.6196,0.8576929553485962,1.0,chronological_holdout_ecrre,1_6,gain_abs,MW

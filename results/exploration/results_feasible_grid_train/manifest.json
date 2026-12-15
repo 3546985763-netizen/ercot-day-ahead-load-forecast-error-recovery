@@ -1,0 +1,11 @@
+{
+  "input": "/home/sys4/extreme_environment_power_load_codex56_fast_20261124_191740/data/processed/erco_hourly_feasible.csv",
+  "rows": 52601,
+  "feasible_rule": "P90xP75",
+  "strict_p95_p90_hours": 14,
+  "compound_episodes": 25,
+  "compound_clean24": 10,
+  "compound_clean48": 12,
+  "hot_only_episodes": 248,
+  "matched_controls": 77
+}

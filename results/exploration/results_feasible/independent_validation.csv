@@ -1,0 +1,4 @@
+n_event,n_control,estimate,ci_low,ci_high,p_value,validation,held_out
+1,0,,,,,leave_year_out_test_slice,2019
+0,5,,,,,time_out_of_sample,>2019
+0,0,,,,,event_id_even_holdout,even_episode_ids

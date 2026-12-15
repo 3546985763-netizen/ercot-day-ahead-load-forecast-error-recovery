@@ -1,0 +1,11 @@
+{
+  "status": "temporarily_unavailable_for_identification",
+  "candidate": "station-level spatial representativeness mismatch",
+  "input": "data/processed/erco_event_hourly_feasible.csv",
+  "complete_events": 19,
+  "station_count_unique_in_event_windows": [5],
+  "station_count_variation": false,
+  "reason": "The event-window panel has all five stations at every retained event hour. A dispersion proxy can be reconstructed from raw NOAA files, but without ERCOT zone load weights or a spatially resolved forecast, it cannot distinguish measurement mismatch from genuine system-wide weather response. It is retained as an untested candidate rather than treated as a null or refutation.",
+  "next_data_needed": ["ERCOT weather-zone forecast inputs or load-zone weights", "station/zone-level forecast vintage"],
+  "not_used_as_evidence": true
+}
